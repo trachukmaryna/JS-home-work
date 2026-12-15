@@ -1,0 +1,25 @@
+html {
+	min-height: 100%;
+}
+
+body {
+	margin: 0;
+	min-height: 100vh;
+	box-sizing: border-box;
+	padding-block: 50px;
+	padding-inline: 30px;
+	background: radial-gradient(circle at 15% 20%, rgba(255, 255, 255, 0.35) 0, transparent 40%), radial-gradient(circle at 85% 80%, rgba(255, 255, 255, 0.25) 0, transparent 45%), linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 50%, #d4fc79 100%);
+	background-attachment: fixed;
+
+	h1 {
+		text-align: center;
+		font-size: 50px;
+		color: #031a33;
+	}
+	a {
+		font-size: 25px;
+	}
+	p {
+		font-size: 18px !important;
+	}
+}
