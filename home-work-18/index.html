@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Домашнє завдання № 18</title>
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+		<div class="wrapper">
+			<header class="header"></header>
+			<main class="page">
+
+				<h1 class="page__title">Домашнє завдання № 18</h1>
+				<section class="calculator">
+					<h2 class="calculator__title title">Задача № 1. Розробити калькулятор</h2>
+					<div class="calculator__container">
+						<div class="calculator__numbers">
+							<div class="calculator__wrapper">
+								<label for="number-first">First number</label>
+								<input type="number" id="number-first" class="calculator__input" placeholder="0">
+							</div>
+							<div class="calculator__wrapper">
+								<label for="number-second">Second number</label>
+								<input type="number" id="number-second" class="calculator__input" placeholder="0">
+							</div>
+						</div>
+						<div class="calculator__buttons">
+							<button type="button" id="addition" class="calculator__button">Додати</button>
+							<button type="button" id="subtraction" class="calculator__button">Відняти</button>
+							<button type="button" id="multiplication" class="calculator__button">Помножити</button>
+							<button type="button" id="division" class="calculator__button">Поділити</button>
+						</div>
+						<div class="calculator__result">
+							<label for="result">Result</label>
+							<input readonly type="text" id="result" class="calculator__input" placeholder="0">
+						</div>
+					</div>
+				</section>
+				<section class="converter">
+					<h2 class="converter__title title">Задача 2. Зробити конвертер валют (курси валют – константи у скрипті)</h2>
+					<div class="converter__container">
+						<div class="converter__body">
+							<div class="converter__wrapper">
+								<label for="sum-in-grn">Amount in hryvnias</label>
+								<input type="number" id="sum-in-grn" class="converter__input" placeholder="0">
+							</div>
+							<button type="button" class="converter__button" id="convert">Convert</button>
+						</div>
+						<div class="converter__bottom">
+							<div class="converter__wrapper">
+								<label for="sum-in-eur">Amount in euros</label>
+								<input readonly type="number" id="sum-in-eur" class="converter__input" placeholder="0">
+							</div>
+							<div class="converter__wrapper">
+								<label for="sum-in-usd">Amount in dollars</label>
+								<input readonly type="number" id="sum-in-usd" class="converter__input" placeholder="0">
+							</div>
+						</div>
+					</div>
+				</section>
+				<section class="age">
+					<h2 class="age__title title">Задача 3. Користувач задає рік народження.Визначити кількість років користувача.</h2>
+					<div class="age__container">
+						<div class="age__body">
+							<label for="year-of-birth">Enter your year of birth</label>
+							<input type="number" id="year-of-birth" class="age__input" placeholder="0">
+						</div>
+						<div class="age__result-text" id="result-text"></div>
+						<button type="button" class="age__button" id="result-button">Result</button>
+					</div>
+				</section>
+				<section class="wishlist">
+					<h2 class="wishlist__title title">Задача 4. Наперед задано у скрипті масив зі списком бажань. Після завантаження сторінки випадковим чином вибираються 3 і відображаються у окремих div (їх треба створити і додати на сторінку)
+					</h2>
+					<div class="wishlist__container">
+						<div class="wishlist__list" id="wishlist"></div>
+					</div>
+				</section>
+				<section class="table-numbers">
+					<h2 class="table-numbers__title title">Задача 5. Відобразити таблицю з випадковими числами (її треба динамічно створити і вставити на сторінку). Кількість рядків і стовпців задає користувач.
+					</h2>
+					<div class="table-numbers__container">
+						<div class="table-numbers__body">
+							<div class="table-numbers__rows">
+								<label for="rows">Enter the number of rows</label>
+								<input type="number" id="rows" class="table-numbers__input" min="1" placeholder="1">
+							</div>
+							<div class="table-numbers__columns">
+								<label for="columns">Enter the number of columns</label>
+								<input type="number" id="columns" class="table-numbers__input" min="1" placeholder="1">
+							</div>
+						</div>
+						<button type="button" class="table-numbers__button" id="create-table">Create a table</button>
+						<div class="table-numbers__wrapper" id="dynamic-table"></div>
+					</div>
+				</section>
+				<section class="scores">
+					<h2 class="scores__title title"> Задача № 6. Користувач задає кількість оцінок і натискає на кнопку «get table». В результаті формується таблиця з input, куди користувач вводить оцінки. Після цього натискає на кнопку “get sum” і знаходить середнє значення.
+					</h2>
+					<div class="scores__container">
+						<div class="scores__wrapper">
+							<div class="scores__body">
+								<label for="scores-number">Number of grades</label>
+								<input type="number" id="scores-number" class="scores__input" min="1" placeholder="1">
+							</div>
+							<button type="button" class="scores__button" id="get-table">Get table</button>
+						</div>
+						<div class="scores__bottom">
+							<div class="scores__table-container" id="scores-table"></div>
+							<button type="button" class="scores__button" id="get-average">Get average sum</button>
+							<div class="scores__average" id="average"></div>
+						</div>
+					</div>
+				</section>
+				<section class="travel">
+					<h2 class="travel__title title">Задача 7. Подорож складається з 3 етапів. На кожному етапі користувач може вибрати один з видів транспорту (авто, автобус, літак - випадаючий список), харчування (сніданок, обід, вечеря – checkbоx) та одного з 3-х гідів(використати - radio buttons). Ціни визначте самі. Підрахувати загальну вартість.
+					</h2>
+					<div class="travel__container">
+						<div class="travel__body">
+							<div class="travel__stage">
+								<h3 class="travel__stage-title">Stage 1</h3>
+								<div class="travel__transport transport">
+									<label for="transport-1">Transport</label>
+									<select class="transport__select" id="transport-1" name="transport-1">
+										<option value disabled selected>Select transport</option>
+										<option value="300">Auto</option>
+										<option value="600">Bus</option>
+										<option value="3500">Plane</option>
+									</select>
+								</div>
+								<div class="travel__food food">
+									<div class="food__checkbox">
+										<input id="breakfast-1" class="food__input" type="checkbox" value="100" name="breakfast-1">
+										<label for="breakfast-1" class="food__label"><span class="food__text">Breakfast</span></label>
+									</div>
+									<div class="food__checkbox">
+										<input id="lunch-1" class="food__input" type="checkbox" value="250" name="lunch-1">
+										<label for="lunch-1" class="food__label"><span class="food__text">Lunch</span></label>
+									</div>
+									<div class="food__checkbox">
+										<input id="dinner-1" class="food__input" type="checkbox" value="500" name="dinner-1">
+										<label for="dinner-1" class="food__label"><span class="food__text">Dinner</span></label>
+									</div>
+								</div>
+								<div class="travel__guides guides">
+									<div class="guides__item">
+										<input type="radio" id="guide-1-stage-1" name="guide-stage-1" value="350" checked>
+										<label for="guide-1-stage-1">Guide 1</label>
+									</div>
+									<div class="guides__item">
+										<input type="radio" id="guide-2-stage-1" name="guide-stage-1" value="800">
+										<label for="guide-2-stage-1">Guide 2</label>
+									</div>
+									<div class="guides__item">
+										<input type="radio" id="guide-3-stage-1" name="guide-stage-1" value="1000">
+										<label for="guide-3-stage-1">Guide 3</label>
+									</div>
+								</div>
+							</div>
+							<div class="travel__stage">
+								<h3 class="travel__stage-title">Stage 2</h3>
+								<div class="travel__transport transport">
+									<label for="transport-2">Transport</label>
+									<select class="transport__select" id="transport-2" name="transport-2">
+										<option value disabled selected>Select transport</option>
+										<option value="800">Auto</option>
+										<option value="500">Bus</option>
+										<option value="4800">Plane</option>
+									</select>
+								</div>
+								<div class="travel__food food">
+									<div class="food__checkbox">
+										<input id="breakfast-2" class="food__input" type="checkbox" value="150" name="breakfast-2">
+										<label for="breakfast-2" class="food__label"><span class="food__text">Breakfast</span></label>
+									</div>
+									<div class="food__checkbox">
+										<input id="lunch-2" class="food__input" type="checkbox" value="354" name="lunch-2">
+										<label for="lunch-2" class="food__label"><span class="food__text">Lunch</span></label>
+									</div>
+									<div class="food__checkbox">
+										<input id="dinner-2" class="food__input" type="checkbox" value="800" name="dinner-2">
+										<label for="dinner-2" class="food__label"><span class="food__text">Dinner</span></label>
+									</div>
+								</div>
+								<div class="travel__guides guides">
+									<div class="guides__item">
+										<input type="radio" id="guide-1-stage-2" name="guide-stage-2" value="500" checked>
+										<label for="guide-1-stage-2">Guide 1</label>
+									</div>
+									<div class="guides__item">
+										<input type="radio" id="guide-2-stage-2" name="guide-stage-2" value="700">
+										<label for="guide-2-stage-2">Guide 2</label>
+									</div>
+									<div class="guides__item">
+										<input type="radio" id="guide-3-stage-2" name="guide-stage-2" value="2000">
+										<label for="guide-3-stage-2">Guide 3</label>
+									</div>
+								</div>
+							</div>
+							<div class="travel__stage">
+								<h3 class="travel__stage-title">Stage 3</h3>
+								<div class="travel__transport transport">
+									<label for="transport-3">Transport</label>
+									<select class="transport__select" id="transport-3" name="transport-3">
+										<option value disabled selected>Select transport</option>
+										<option value="400">Auto</option>
+										<option value="350">Bus</option>
+										<option value="4000">Plane</option>
+									</select>
+								</div>
+								<div class="travel__food food">
+									<div class="food__checkbox">
+										<input id="breakfast-3" class="food__input" type="checkbox" value="120" name="breakfast-3">
+										<label for="breakfast-3" class="food__label"><span class="food__text">Breakfast</span></label>
+									</div>
+									<div class="food__checkbox">
+										<input id="lunch-3" class="food__input" type="checkbox" value="300" name="lunch-3">
+										<label for="lunch-3" class="food__label"><span class="food__text">Lunch</span></label>
+									</div>
+									<div class="food__checkbox">
+										<input id="dinner-3" class="food__input" type="checkbox" value="600" name="dinner-3">
+										<label for="dinner-3" class="food__label"><span class="food__text">Dinner</span></label>
+									</div>
+								</div>
+								<div class="travel__guides guides">
+									<div class="guides__item">
+										<input type="radio" id="guide-1-stage-3" name="guide-stage-3" value="400" checked>
+										<label for="guide-1-stage-3">Guide 1</label>
+									</div>
+									<div class="guides__item">
+										<input type="radio" id="guide-2-stage-3" name="guide-stage-3" value="900">
+										<label for="guide-2-stage-3">Guide 2</label>
+									</div>
+									<div class="guides__item">
+										<input type="radio" id="guide-3-stage-3" name="guide-stage-3" value="1500">
+										<label for="guide-3-stage-3">Guide 3</label>
+									</div>
+								</div>
+							</div>
+							<button type="button" id="travel-btn" class="travel__button">Calculate</button>
+							<div class="travel__sum" id="travel-sum"></div>
+						</div>
+					</div>
+				</section>
+			</main>
+			<footer class="footer"></footer>
+		</body>
+		<script src="./javascript/javascript.js"></script>
+	</html>
