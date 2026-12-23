@@ -371,10 +371,10 @@ window.addEventListener('load', () => {
 		}
 	}
 
-	const product1: Product = new Product('/img/365121416.webp', 'Ноутбук ASUS Vivobook S16 M3607KA-SH127', 42999, Label.TopSellers)
-	const product2: Product = new Product('/img/569656238.webp', 'Ноутбук Acer Aspire Go 15 AG15-72P-51SC', 36999, Label.Sale)
-	const product3: Product = new Product('/img/643348757.webp', 'Ноутбук Lenovo IdeaPad Slim 3 15AMN8', 33999, Label.TopSellers)
-	const product4: Product = new Product('/img/664015339.webp', 'Ноутбук Lenovo IdeaPad Slim 3 15AMN8', 7345, Label.TopSellers)
+	const product1: Product = new Product('img/365121416.webp', 'Ноутбук ASUS Vivobook S16 M3607KA-SH127', 42999, Label.TopSellers)
+	const product2: Product = new Product('img/569656238.webp', 'Ноутбук Acer Aspire Go 15 AG15-72P-51SC', 36999, Label.Sale)
+	const product3: Product = new Product('img/643348757.webp', 'Ноутбук Lenovo IdeaPad Slim 3 15AMN8', 33999, Label.TopSellers)
+	const product4: Product = new Product('img/664015339.webp', 'Ноутбук Lenovo IdeaPad Slim 3 15AMN8', 7345, Label.TopSellers)
 
 	const shop: Shop = new Shop('products-items', [product1, product2, product3, product4])
 	shop.createdProducts()

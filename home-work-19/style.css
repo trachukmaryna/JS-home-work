@@ -218,7 +218,7 @@ section:not(:last-child) {
 	overflow: hidden;
 	height: 500px;
 	border-radius: 12px;
-	background-image: url("/img/wood.jpg");
+	background-image: url("img/wood.jpg");
 	background-size: cover;
 	background-position: center;
 }
