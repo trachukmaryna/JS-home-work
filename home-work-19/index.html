@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Домашнє завдання № 19</title>
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+		<div class="wrapper">
+			<header class="header"></header>
+			<main class="page">
+				<h1 class="page__title">Домашнє завдання № 19</h1>
+				<section class="hello-list">
+					<div class="hello-list__container" id="hello-list">
+						<h2 class="hello-list__title title">
+							Задача 1. Дано 10 рядків тексту «Hello!» у окремих div. При кліку на якийсь із них усі наступні повинні бути зафарбовані у червоний колір.
+						</h2>
+					</div>
+				</section>
+				<section class="linked-inputs">
+					<div class="linked-inputs__container">
+						<div class="linked-inputs__body" id="linked-inputs">
+							<h2 class="linked-inputs__title title">
+								Задача 2. Дано 5 елементів input. При введенні значення у якийсь із них необхідно автоматично заповнювати інші (усі попередні у спадному порядку(кожен попередній має значення на 1 менше за наступний), усі наступні на 1 більше (кожен наступне на 1 більше за попереднього)
+							</h2>
+						</div>
+					</div>
+				</section>
+				<section class="numbered-list">
+					<div class="numbered-list__container">
+						<h2 class="numbered-list__title title">
+							Задача 3. Дано 5 випадковим чином згенерованих нумерованих списків з рандомними числами (кількість елементів у списку випадкова від 1 до 10, елементи випадкові – від 1 до 100). При натисненні на кнопку нумеровані списки з парною кількістю елементів зафарбувати у зелений колір, інші у червоний.
+						</h2>
+						<div class="numbered-list__body" id="numbered-list"></div>
+						<button class="numbered-list__button" type="button" id="numbered-list-button">Зафарбувати</button>
+					</div>
+				</section>
+				<section class="tables">
+					<div class="tables__container">
+						<span class="tables__audit audit">ДЛЯ ПЕРЕВІРКИ</span>
+						<h2 class="tables__title title">
+							Задача 4. Дано 3 таблиці розмірності 3*3 з випадковими числами. Якщо відбувається клік на якійсь із клітинок, то до відповідної таблиці додається червона рамка (спробуйте додати можливість відображення кількості кліків біля назви таблиці з використанням відповідно доданого для цього атрибута).
+						</h2>
+						<div class="tables__body" id="tables"></div>
+					</div>
+				</section>
+				<section class="products">
+					<div class="products__container">
+						<h2 class="products__title title">
+							Задача 5. Відображаємо картки товарів, які користувач може вибирати. Вибраний товар має зелену рамку (при кліку робити toogle з класом вибраного елемента)
+						</h2>
+						<div class="products__body">
+							<div class="products__items" id="products-items"></div>
+						</div>
+					</div>
+				</section>
+				<section class="athletes">
+					<div class="athletes__container">
+						<span class="athletes__audit audit">ДЛЯ ПЕРЕВІРКИ</span>
+						<h2 class="athletes__title title">
+							Задача 6. Дано список спортсменів. Потрібно сформувати список тих, які будуть брати участь у змаганні. При цьому є два стовпці. В одному відображені всі спортсмени, в іншому – список тих, хто був вибраний. При натисканні на зелену стрілку спортсмен переміщається у список для змагань. При натисканні на червону стрілку спортсмен переміщається у загальний список.
+						</h2>
+						<div class="athletes__body" id="athletes-container">
+						</div>
+					</div>
+				</section>
+				<section class="snow">
+					<div class="snow__container">
+						<span class="snow__audit audit">ДЛЯ ПЕРЕВІРКИ</span>
+						<h2 class="snow__title title">
+							Задача 7. Відобразити падаючий сніг. Сніжинка з’являється у верхній частині екрану (top =0) і з випадковою швидкістю рухається вниз (у setInterval викликати метод, у якому додавати крок до top). Як тільки сніжинка досягає нижньої частини екрану (top>maxTop) вона знову повинна з’явитись у верхній частині екрану (top=0).
+						</h2>
+						<div class="snow__body" id="snow-container"></div>
+					</div>
+				</section>
+			</main>
+			<footer class="footer"></footer>
+		</body>
+		<script src="./javascript/javascript.js"></script>
+	</html>

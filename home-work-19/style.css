@@ -1,0 +1,232 @@
+/* ===== Базові ===== */
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+body {
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 1;
+	color: #252525;
+	min-height: 100vh;
+	background: linear-gradient(135deg, #e0eafc 0%, #f5e6f0 50%, #fdf6e3 100%);
+	background-attachment: fixed;
+}
+
+body.scroll-lock {
+	overflow: hidden;
+	touch-action: none;
+	overscroll-behavior: none;
+}
+
+.wrapper {
+	overflow: clip;
+	min-height: 100%;
+	display: flex;
+	flex-direction: column;
+}
+
+.wrapper > main {
+	flex-grow: 1;
+}
+
+.page__title {
+	text-align: center;
+	font-size: 40px;
+}
+
+.title {
+	font-size: 30px;
+}
+.audit {
+	color: red;
+	font-weight: 800;
+}
+[class*="__container"] {
+	max-width: 1500px;
+	margin: 0 auto;
+	padding-left: 15px;
+	padding-right: 15px;
+}
+section:not(:last-child) {
+	margin-bottom: 40px;
+}
+/*=======================================*/
+.hello-list div {
+	cursor: pointer;
+	font-size: 25px;
+}
+/*=======================================*/
+.linked-inputs__body {
+	display: inline-flex;
+	flex-direction: column;
+	gap: 5px;
+}
+.linked-inputs__container input {
+	max-width: 150px;
+}
+/*=======================================*/
+.numbered-list {
+}
+.numbered-list__container {
+}
+.numbered-list__title {
+}
+.numbered-list__body ol {
+	font-size: 20px;
+	border: 1px solid #000;
+	max-width: 150px;
+}
+.numbered-list__body li {
+	font-weight: 700;
+}
+.numbered-list__body li::marker {
+	font-weight: 400;
+}
+.numbered-list__button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 5px 10px;
+	border-radius: 15px;
+	background-color: rgba(73, 140, 216, 0.747);
+}
+/*=======================================*/
+.tables__body table {
+	border-collapse: collapse;
+	margin-bottom: 15px;
+}
+
+.tables__body td {
+	border: 1px solid #999;
+	padding: 6px 10px;
+	text-align: center;
+}
+/*=======================================*/
+.products__items {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	background-color: #fff;
+}
+
+.products__item {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	padding: 16px 20px 24px;
+	border: 2px solid transparent;
+	border-right-color: #eee;
+	cursor: pointer;
+	transition: border-color 0.2s;
+}
+
+.products__item:hover {
+	border-color: #ccc;
+}
+
+.products__item--selected,
+.products__item--selected:hover {
+	border-color: #00a046;
+}
+
+.products__item span {
+	align-self: flex-start;
+	padding: 6px 12px;
+	border-radius: 20px;
+	background-color: #ffa900;
+	color: #fff;
+	font-size: 14px;
+	font-weight: 700;
+}
+
+.products__item img {
+	width: 100%;
+	height: 180px;
+	object-fit: contain;
+}
+
+.products__item h3 {
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 1.3;
+	color: #221f1f;
+}
+
+.products__item div {
+	font-size: 26px;
+	color: #f84147;
+}
+
+.products__item div::after {
+	content: " ₴";
+	font-size: 18px;
+}
+
+.products__item span.products__label--sale {
+	background-color: #f84147;
+}
+/*=======================================*/
+.athletes__body {
+	display: flex;
+	gap: 40px;
+	align-items: flex-start;
+}
+
+.athletes__body > div {
+	flex: 1;
+	max-width: 320px;
+}
+
+.athletes__body h3 {
+	text-align: center;
+	margin-bottom: 10px;
+	font-weight: 400;
+}
+
+.athletes__body ul {
+	list-style: none;
+	margin: 0;
+	padding: 8px;
+	min-height: 300px;
+	border: 2px solid #000;
+	background-color: #fff;
+}
+
+.athletes__body li {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 8px 12px;
+	margin-bottom: 8px;
+	border: 2px solid #000;
+	font-size: 20px;
+}
+
+.athletes__body li button {
+	border: none;
+	background: none;
+	font-size: 28px;
+	font-weight: 700;
+	cursor: pointer;
+}
+/*=======================================*/
+.snow__body {
+	position: relative;
+	overflow: hidden;
+	height: 500px;
+	border-radius: 12px;
+	background-image: url("/img/wood.jpg");
+	background-size: cover;
+	background-position: center;
+}
+
+.snow__flake {
+	position: absolute;
+	color: #fff;
+	pointer-events: none;
+	user-select: none;
+	text-shadow: 0 0 4px rgba(0, 0, 0, 0.3);
+}
